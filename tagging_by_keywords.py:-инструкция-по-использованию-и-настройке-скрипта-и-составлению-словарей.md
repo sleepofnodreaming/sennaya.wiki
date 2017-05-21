@@ -1,4 +1,4 @@
-# tagging_by_keywords.py
+# 
 
 ## Составление словаря
 
